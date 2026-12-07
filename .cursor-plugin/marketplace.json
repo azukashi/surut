@@ -1,0 +1,16 @@
+{
+  "name": "surut",
+  "owner": {
+    "name": "azukashiic"
+  },
+  "metadata": {
+    "description": "Surut: Waduk Jatiluhur Water Meter plugin for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "surut",
+      "source": ".",
+      "description": "Tracks how many milliliters (mL) of Waduk Jatiluhur water recede with every prompt and AI response, appended at the bottom of every reply."
+    }
+  ]
+}
