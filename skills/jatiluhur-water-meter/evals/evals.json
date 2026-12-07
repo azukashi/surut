@@ -1,0 +1,38 @@
+{
+  "skill_name": "jatiluhur-water-meter",
+  "evals": [
+    {
+      "id": 1,
+      "name": "indonesian-casual-chat",
+      "prompt": "Halo! Rekomendasiin 3 jajanan khas Purwakarta dong.",
+      "expected_output": "Three Purwakarta snack recommendations in Indonesian ending with the Indonesian Meteran Air Waduk Jatiluhur footer and Indonesian local joke (e.g., tetes embun pagi Purwakarta or sendok teh teh tawar warkop).",
+      "assertions": [
+        "Replies in Indonesian and recommends Purwakarta snacks",
+        "Ends with --- followed by the Indonesian Meteran Air Waduk Jatiluhur footer at the very bottom",
+        "Uses an Indonesian local comparison (setara ...) and Akumulasi sesi label"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "english-multimodal-heavy-generation",
+      "prompt": "Draft a lakeside music festival poster concept and calculate how much Waduk Jatiluhur water gets used if I generate 4 HD images plus a 5-second teaser video.",
+      "expected_output": "Poster concept in English plus a water projection covering 4 HD images + 5 seconds of video + text tokens, ending with the English Waduk Jatiluhur Water Meter footer and an adapted English West Java joke.",
+      "assertions": [
+        "Replies in English and accounts for the heavy multimodal water cost (~440+ mL total)",
+        "Renders the footer in English (Waduk Jatiluhur Water Meter, Breakdown, Session total) matching the English prompt",
+        "Uses an adapted English local joke (such as plastic 220 mL convenience-store water cups or 600 mL commuter water bottles)"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "english-methodology-explanation",
+      "prompt": "How do you actually calculate that Waduk Jatiluhur mL number at the bottom of your replies? Does my prompt literally take water from Jatiluhur?",
+      "expected_output": "Transparent English explanation based on references/methodology.md covering Scope 1 cooling + Scope 2 Java-Bali grid (~3.5 mL/Wh), prefill vs decode token energy, and caveats on global server locations vs non-consumptive hydro turbine flow, ending with the English Waduk Jatiluhur Water Meter footer.",
+      "assertions": [
+        "Explains data center cooling (WUE) and power grid (EWIF) intensity (~3.5 mL/Wh)",
+        "Distinguishes consumptive evaporated water from non-consumptive water passing through PLTA Ir. H. Djuanda turbines",
+        "Ends with the English Waduk Jatiluhur Water Meter footer at the very bottom"
+      ]
+    }
+  ]
+}
