@@ -1,0 +1,18 @@
+{
+  "name": "surut",
+  "displayName": "Surut: Waduk Jatiluhur Water Meter",
+  "description": "Tracks how many milliliters (mL) of Waduk Jatiluhur water recede with every prompt and AI response, appended at the bottom of every reply.",
+  "version": "1.0.0",
+  "author": {
+    "name": "azukashiic",
+    "url": "https://github.com/azukashi"
+  },
+  "homepage": "https://github.com/azukashi/surut",
+  "repository": "https://github.com/azukashi/surut",
+  "license": "MIT",
+  "logo": "./assets/logo.svg",
+  "keywords": ["surut", "water-footprint", "jatiluhur", "agent-skills", "telemetry", "indonesia", "fun"],
+  "category": "productivity",
+  "skills": "./skills/",
+  "rules": "./rules/"
+}
