@@ -1,0 +1,15 @@
+{
+  "name": "surut",
+  "description": "Surut: Waduk Jatiluhur Water Meter plugin for AI coding agents.",
+  "owner": {
+    "name": "azukashiic"
+  },
+  "plugins": [
+    {
+      "name": "surut",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Tracks how many milliliters (mL) of Waduk Jatiluhur water recede with every prompt and AI response, appended at the bottom of every reply."
+    }
+  ]
+}
