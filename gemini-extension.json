@@ -1,0 +1,6 @@
+{
+  "name": "surut",
+  "version": "1.0.0",
+  "description": "Tracks how many milliliters (mL) of Waduk Jatiluhur water recede with every prompt and AI response, appended at the bottom of every reply.",
+  "contextFileName": "AGENTS.md"
+}
