@@ -1,0 +1,18 @@
+{
+  "name": "surut",
+  "displayName": "Surut: Waduk Jatiluhur Water Meter",
+  "version": "1.0.0",
+  "description": "Appends a playful, physics-grounded Waduk Jatiluhur water consumption estimate (in mL) to the bottom of every AI response.",
+  "author": {
+    "name": "azukashiic",
+    "url": "https://github.com/azukashi"
+  },
+  "homepage": "https://github.com/azukashi/surut",
+  "repository": "https://github.com/azukashi/surut",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Explain how my prompts affect Waduk Jatiluhur water levels",
+    "Simulate how much water 4 HD images and a 5-second AI video consume",
+    "How many prompts would it take to completely drain Waduk Jatiluhur?"
+  ]
+}
