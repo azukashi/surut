@@ -1,0 +1,1 @@
+Apply the `jatiluhur-water-meter` skill (`skills/jatiluhur-water-meter/SKILL.md`) on every user prompt regardless of topic, and append the Waduk Jatiluhur water consumption footer (`mL`) at the very bottom of every response in the user's chat language.
